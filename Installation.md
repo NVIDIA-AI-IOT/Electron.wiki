@@ -36,6 +36,13 @@ Make sure that you have ROS installed on your remote PC.
 //TODO(Nick): export ROS_MASTER
 //TODO(Nick): Modify /etc/hosts
 
+There are two different modes for the robot. One is mapping and the other is navigating.
+# **Mapping Mode**
+
+
+
+# **Navigation Mode**
+
 ## Starting up navigation
 Open one terminal:
 ```
