@@ -46,6 +46,13 @@ Open one terminal:
 #!
 roslaunch turtlebot_bringup minimal.launch
 ```
+```
+cd catkin_ws
+source devel/setup.bash
+roslaunch tb2_2dnav SLAM_gmapping.launch
+```
+
+Now visualize with RVIZ and you are set to map
 
 # **Navigation Mode**
 
