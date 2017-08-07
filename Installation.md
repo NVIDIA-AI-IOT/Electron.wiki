@@ -5,8 +5,6 @@
 
 ***
 
-# **Installation**
-
 ## Setting up your catkin workspace and installing ROS Kinetic dependencies
 First, successfully install ROS Kinetic by going to the following URL: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
@@ -27,7 +25,9 @@ sudo apt-get install -y ros-kinetic-turtlebot
 Then, go to this link and select kinetic to figure out how to create a catkin workspace: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
 Other ROS dependencies you need to install include the following:
-  * 
+  * amcl
+  * slam_gmapping
+  * rplidar_ros
 
 Finally, go into the src folder of your workspace and clone this GitHub repo there.
 
@@ -46,10 +46,21 @@ Open one terminal:
 #!
 roslaunch turtlebot_bringup minimal.launch
 ```
+Open up another terminal:
 ```
 cd catkin_ws
 source devel/setup.bash
 roslaunch tb2_2dnav SLAM_gmapping.launch
+```
+Open up a final terminal so you can control your turtlebot with a keyboard:
+```
+cd catkin_ws
+source devel/setup.bash
+rosrun tb2_2dnav teleop_key_record.py
+```
+To save the map that you created, you can run the following command in another terminal:
+```
+rosrun map_server map_saver -f /save/map/to/this/location
 ```
 
 Now visualize with RVIZ and you are set to map
